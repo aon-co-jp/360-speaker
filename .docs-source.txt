@@ -1,3 +1,3 @@
 source: aon-co-jp/360-speaker
-commit: 2dd77ab8b9a63ed04506d63c0026231fff9ebb2f
-updated: 2026-12-04T21:06:28Z
+commit: 4835e0447a836a6ef8cf14316f47250a7f8199db
+updated: 2026-12-05T21:06:32Z

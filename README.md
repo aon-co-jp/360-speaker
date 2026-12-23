@@ -72,7 +72,7 @@ copy target\wasm32-unknown-unknown\release\speaker360_sim.wasm ..\web\sim.wasm
 Tang Band、Peerless/Vifa、Accuton、Monacor、Eton、Eminence、Celestion、Beyma、B&C Speakers、Tannoy、パイオニア、Focal(単品)は、今回の検索では取扱店を確認できませんでした(調べ不足の可能性があります。TADは追加の指摘で取扱店が見つかりました)(外部検索リンクを使ってください)。 在庫・価格・販売の可否は各サイトで必ず確認してください。
 
 <!-- SHOPS:START -->
-**毎朝の自動確認(最終 2026-12-22、サイト内検索で確認できたものだけ・自動更新)**
+**毎朝の自動確認(最終 2026-12-23、サイト内検索で確認できたものだけ・自動更新)**
 
 | サイト | 確認できたブランド |
 |---|---|
@@ -80,7 +80,7 @@ Tang Band、Peerless/Vifa、Accuton、Monacor、Eton、Eminence、Celestion、Be
 | [Sound Imports](https://www.soundimports.eu/) (欧州) | [Accuton](https://www.soundimports.eu/en/search?q=Accuton) ・ [Beyma](https://www.soundimports.eu/en/search?q=Beyma) ・ [BlieSMa](https://www.soundimports.eu/en/search?q=BlieSMa) ・ [Dayton Audio](https://www.soundimports.eu/en/search?q=Dayton%20Audio) ・ [Eton](https://www.soundimports.eu/en/search?q=Eton) ・ [JBL](https://www.soundimports.eu/en/search?q=JBL) ・ [Monacor](https://www.soundimports.eu/en/search?q=Monacor) ・ [Peerless](https://www.soundimports.eu/en/search?q=Peerless) ・ [Radian](https://www.soundimports.eu/en/search?q=Radian) ・ [SB Acoustics](https://www.soundimports.eu/en/search?q=SB%20Acoustics) ・ [SEAS](https://www.soundimports.eu/en/search?q=SEAS) ・ [Scan-Speak](https://www.soundimports.eu/en/search?q=Scan-Speak) ・ [Tang Band](https://www.soundimports.eu/en/search?q=Tang%20Band) ・ [Visaton](https://www.soundimports.eu/en/search?q=Visaton) |
 | [Willy's HiFi](https://willys-hifi.com/) (海外) | [Accuton](https://willys-hifi.com/search?q=Accuton) ・ [Dayton Audio](https://willys-hifi.com/search?q=Dayton%20Audio) ・ [Monacor](https://willys-hifi.com/search?q=Monacor) ・ [Peerless](https://willys-hifi.com/search?q=Peerless) ・ [SB Acoustics](https://willys-hifi.com/search?q=SB%20Acoustics) ・ [SEAS](https://willys-hifi.com/search?q=SEAS) |
 
-確認できなかったサイト: ヨドバシ.com(接続できない(タイムアウト等))、RSコンポーネンツ(検索の仕組みを自動で見つけられない)、FOSTEX公式ストア(検索の仕組みを自動で見つけられない)、Falcon Acoustics(自動アクセスを拒否された(403)。回避はしない)、Masori(接続できない(タイムアウト等))、Toutlehautparleur(自動アクセスを拒否された(403)。回避はしない)、Lautsprechershop.de(検索の仕組みを自動で見つけられない)
+確認できなかったサイト: ヨドバシ.com(接続できない(タイムアウト等))、RSコンポーネンツ(HTTP 503)、FOSTEX公式ストア(検索の仕組みを自動で見つけられない)、Falcon Acoustics(自動アクセスを拒否された(403)。回避はしない)、Masori(接続できない(タイムアウト等))、Toutlehautparleur(自動アクセスを拒否された(403)。回避はしない)、Lautsprechershop.de(検索の仕組みを自動で見つけられない)
 <!-- SHOPS:END -->
 
 **他ブランドのスピーカーユニット(外部検索リンク)**
